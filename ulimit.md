@@ -4,7 +4,7 @@
 
 如果是ubuntu/centos均可修改`/etc/sysctl.conf`
 
-找到fs.file-max这一行，修改其值为1024000，并保存退出。然后执行`sysctl -p`使其生效
+找到`fs.file-max`这一行，修改其值为1024000，并保存退出。然后执行`sysctl -p`使其生效
 
 打开文件`/etc/security/limits.conf`
 
