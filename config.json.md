@@ -33,7 +33,7 @@
 | speed_limit_per_con  | rate limit for each connection             | 单连接限速，单位KB                            |
 | speed_limit_per_user | rate limit for each user                   | 单用户限速，单位KB                            |
 
-其中各protocol与obfs介绍参见：[混淆插件说明](https://github.com/breakwa11/shadowsocks-rss/wiki/obfs)
+其中各protocol与obfs介绍参见：[混淆插件说明](https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/obfs)
 
 注：客户端的protocol和obfs配置必须与服务端的一致，除非服务端配置为兼容插件。
 
