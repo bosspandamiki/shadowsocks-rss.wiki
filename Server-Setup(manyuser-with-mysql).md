@@ -20,7 +20,7 @@ apt-get install git
 
 ### 获取源代码 ###
 
-`git clone -b manyuser https://github.com/shadowsocksr/shadowsocksr.git`
+`git clone -b manyuser https://github.com/shadowsocksr-backup/shadowsocksr.git`
 
 执行完毕后此目录会新建一个shadowsocks目录，其中根目录的是多用户版（即数据库版），子目录中的是单用户版。
 
@@ -142,4 +142,4 @@ python server.py
 
 ### 其它重要配置 ###
 
-参见 [https://github.com/breakwa11/shadowsocks-rss/wiki/ulimit](https://github.com/breakwa11/shadowsocks-rss/wiki/ulimit)
+参见 [https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/ulimit](https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/ulimit)
