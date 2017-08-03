@@ -209,4 +209,4 @@ Default address: `127.0.0.1` Default port: 1080
 Note: Python client only supports SOCKS proxy.
 
 Install on Windows server:
-[https://github.com/breakwa11/shadowsocks-rss/wiki/Server-Setup-on-Windows](https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/Server-Setup-on-Windows)
+[https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/Server-Setup-on-Windows](https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/Server-Setup-on-Windows)
